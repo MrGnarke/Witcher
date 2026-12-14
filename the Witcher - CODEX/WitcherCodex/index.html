@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <title>The Witcher Codex</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="The Witcher Codex - strona główna">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>
+          <strong>THE WITCHER</strong>
+          <small>CODEX</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Główna nawigacja" data-i18n-aria="nav_aria">
+        <a href="#home" data-nav="home" data-i18n="nav_home">Strona główna</a>
+        <a href="#encyclopedia" data-nav="encyclopedia" data-i18n="nav_encyclopedia">Encyklopedia</a>
+        <a href="#bestiary" data-nav="bestiary" data-i18n="nav_bestiary">Bestiariusz</a>
+        <a href="#atlas" data-nav="atlas" data-i18n="nav_atlas">Atlas</a>
+        <a href="#chronicles" data-nav="chronicles" data-i18n="nav_chronicles">Kroniki</a>
+        <a href="#alchemy" data-nav="alchemy" data-i18n="nav_alchemy">Alchemia</a>
+        <a href="#equipment" data-nav="equipment" data-i18n="nav_equipment">Ekwipunek</a>
+        <a href="#characters" data-nav="characters" data-i18n="nav_characters">Postacie</a>
+        <a href="#dev-tools" data-nav="dev-tools" data-i18n="nav_devtools">Dev Tool</a>
+      </nav>
+
+      <div class="language-switch" aria-label="Język strony" data-i18n-aria="language_label">
+        <button type="button" data-lang="pl" class="active" aria-pressed="true">PL</button>
+        <span>/</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <span>/</span>
+        <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer class="footer">
+      <p data-i18n="footer_note">Nieoficjalny projekt fanowski. Dane mają charakter przykładowy.</p>
+      <p><span data-i18n="footer_status">Kodex znajduje się wciąż w budowie.</span> <span class="status-rune">✦</span></p>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="monster-modal" hidden>
+    <section class="monster-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Zamknij" data-i18n-aria="close">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+
+  <script>
+    // Ustaw tutaj adres działającego WitcherAPI.
+    // Pozostaw pusty, aby zawsze korzystać z lokalnego JSON.
+    window.CodexConfig = {
+      apiBaseUrl: "http://localhost:5000"
+    };
+  </script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

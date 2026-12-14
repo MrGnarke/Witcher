@@ -1,0 +1,106 @@
+[
+  {
+    "id": "griffin",
+    "name": {"pl":"Gryf", "en":"Griffin", "pt":"Grifo"},
+    "category": {"pl":"Hybrida", "en":"Hybrid", "pt":"Híbrido"},
+    "description": {
+      "pl":"Wielki drapieżnik o orlim łbie, lwich łapach i szerokich skrzydłach. Terytorialny i niebezpieczny na otwartym terenie.",
+      "en":"A large predator combining the features of an eagle and a lion. Territorial and especially dangerous over open ground.",
+      "pt":"Um grande predador com características de águia e leão. É territorial e especialmente perigoso em terreno aberto."
+    },
+    "occurrence": {"pl":"Góry i skaliste pastwiska", "en":"Mountains and rocky grasslands", "pt":"Montanhas e prados rochosos"},
+    "vulnerabilities": {"pl":["Błyskawica","Oleje przeciw hybrydom"], "en":["Aard","Hybrid oil"], "pt":["Aard","Óleo para híbridos"]},
+    "image": "assets/images/monsters/griffin.png"
+  },
+  {
+    "id": "leshen",
+    "name": {"pl":"Leszy", "en":"Leshen", "pt":"Leshen"},
+    "category": {"pl":"Relikt", "en":"Relict", "pt":"Relíquia"},
+    "description": {
+      "pl":"Starożytna istota lasu, która czerpie moc z sosen i krętych korzeni. Chroni okolicę przed intruzami.",
+      "en":"An ancient forest being that draws power from roots and ancient trees. It fiercely protects its territory from intruders.",
+      "pt":"Uma antiga criatura da floresta que retira poder das raízes e das árvores ancestrais. Defende ferozmente o seu território."
+    },
+    "occurrence": {"pl":"Gęste puszcze i pradawne lasy", "en":"Dense forests and ancient woods", "pt":"Florestas densas e bosques ancestrais"},
+    "vulnerabilities": {"pl":["Igni","Oleje przeciw reliktom","Pochodnia"], "en":["Igni","Relict oil","Torch"], "pt":["Igni","Óleo para relíquias","Tocha"]},
+    "image": "assets/images/monsters/leshen.png"
+  },
+  {
+    "id": "werewolf",
+    "name": {"pl":"Wilkołak", "en":"Werewolf", "pt":"Lobisomem"},
+    "category": {"pl":"Klątwa", "en":"Cursed One", "pt":"Amaldiçoado"},
+    "description": {
+      "pl":"Bestialnie silna istota obdarzona ludzką pamięcią i dzikim instynktem. Rany leczone są niezwykle szybko.",
+      "en":"A brutally strong beast carrying fragments of human memory. It heals wounds with frightening speed.",
+      "pt":"Uma criatura brutalmente forte que conserva fragmentos da memória humana e cura feridas com rapidez assustadora."
+    },
+    "occurrence": {"pl":"Leśne osady i pustkowie", "en":"Forest settlements and wilderness", "pt":"Aldeias na floresta e zonas selvagens"},
+    "vulnerabilities": {"pl":["Oleje przeciw przeklętym","Yrden","Srebrny miecz"], "en":["Cursed-oil","Yrden","Silver sword"], "pt":["Óleo para amaldiçoados","Yrden","Espada de prata"]},
+    "image": "assets/images/monsters/werewolf.png"
+  },
+  {
+    "id": "nekker",
+    "name": {"pl":"Nekker", "en":"Nekker", "pt":"Nekker"},
+    "category": {"pl":"Ogroid", "en":"Ogroid", "pt":"Ogroid"},
+    "description": {
+      "pl":"Mała, lecz agresywna istota żyjąca w stadach pod ziemią i w okolicy starych kopalni.",
+      "en":"A small but aggressive creature that lives in underground colonies near old mines.",
+      "pt":"Uma criatura pequena, mas agressiva, que vive em colónias subterrâneas perto de minas antigas."
+    },
+    "occurrence": {"pl":"Mrowiska i opuszczone kopalnie", "en":"Nests and abandoned mines", "pt":"Ninhos e minas abandonadas"},
+    "vulnerabilities": {"pl":["Oleje przeciw ogroidom","Yrden"], "en":["Ogroid oil","Yrden"], "pt":["Óleo para ogroides","Yrden"]},
+    "image": "assets/images/monsters/nekker.png"
+  },
+  {
+    "id": "fiend",
+    "name": {"pl":"Bies", "en":"Fiend", "pt":"Demónio"},
+    "category": {"pl":"Relikt", "en":"Relict", "pt":"Relíquia"},
+    "description": {
+      "pl":"Masywna istota o trzecim oku, które potrafi przerażać przeciwników i śledzić ich ruchy.",
+      "en":"A massive relict with a third eye capable of terrifying opponents and tracking their movements.",
+      "pt":"Uma enorme criatura relíquia com um terceiro olho capaz de aterrorizar os adversários e seguir os seus movimentos."
+    },
+    "occurrence": {"pl":"Ciemne lasy i bagna", "en":"Dark woods and marshlands", "pt":"Florestas sombrias e pântanos"},
+    "vulnerabilities": {"pl":["Oleje przeciw reliktom","Samum","Róg"], "en":["Relict oil","Samum","Devil's puffball"], "pt":["Óleo para relíquias","Samum","Bomba de pólvora do diabo"]},
+    "image": "assets/images/monsters/fiend.png"
+  },
+  {
+    "id": "bruxa",
+    "name": {"pl":"Bruxa", "en":"Bruxa", "pt":"Bruxa"},
+    "category": {"pl":"Wampir", "en":"Vampire", "pt":"Vampiro"},
+    "description": {
+      "pl":"Wyższa forma wampira o niezwykle szybkim ruchu i niszczycielskim krzyku.",
+      "en":"A higher vampire form known for extreme speed and a devastating shriek.",
+      "pt":"Uma forma superior de vampiro conhecida pela velocidade extrema e por um grito devastador."
+    },
+    "occurrence": {"pl":"Ruiny i nocne lasy", "en":"Ruins and nocturnal forests", "pt":"Ruínas e florestas noturnas"},
+    "vulnerabilities": {"pl":["Czerwona Mgiełka","Oleje przeciw wampirom","Quen"], "en":["Black Blood","Vampire oil","Quen"], "pt":["Sangue Negro","Óleo para vampiros","Quen"]},
+    "image": "assets/images/monsters/bruxa.png"
+  },
+  {
+    "id": "drowner",
+    "name": {"pl":"Utopiec", "en":"Drowner", "pt":"Afogador"},
+    "category": {"pl":"Upiór", "en":"Necrophage", "pt":"Necrófago"},
+    "description": {
+      "pl":"Szelest wodorostów i wilgotne oddechy to często jedyne ostrzeżenie przed utopcem.",
+      "en":"Rustling reeds and wet breathing are often the only warning before a drowner attacks.",
+      "pt":"O farfalhar dos juncos e uma respiração húmida são muitas vezes o único aviso antes do ataque."
+    },
+    "occurrence": {"pl":"Brzegi rzek i bagna", "en":"Riverbanks and marshes", "pt":"Margens de rios e pântanos"},
+    "vulnerabilities": {"pl":["Oleje przeciw trupojadom","Igni","Srebrny miecz"], "en":["Necrophage oil","Igni","Silver sword"], "pt":["Óleo para necrófagos","Igni","Espada de prata"]},
+    "image": "assets/images/monsters/drowner.png"
+  },
+  {
+    "id": "ghoul",
+    "name": {"pl":"Ghoul", "en":"Ghoul", "pt":"Carniçal"},
+    "category": {"pl":"Trupojad", "en":"Necrophage", "pt":"Necrófago"},
+    "description": {
+      "pl":"Obezwładniająco głodne stworzenie czerpiące siłę z ciał poległych. Często poluje w grupach.",
+      "en":"A ravenous necrophage that gains strength near the remains of the dead. It often hunts in groups.",
+      "pt":"Um necrófago voraz que ganha força perto dos restos mortais e que costuma caçar em grupo."
+    },
+    "occurrence": {"pl":"Pola bitew i cmentarzyska", "en":"Battlefields and graveyards", "pt":"Campos de batalha e cemitérios"},
+    "vulnerabilities": {"pl":["Oleje przeciw trupojadom","Igni","Aard"], "en":["Necrophage oil","Igni","Aard"], "pt":["Óleo para necrófagos","Igni","Aard"]},
+    "image": "assets/images/monsters/ghoul.png"
+  }
+]

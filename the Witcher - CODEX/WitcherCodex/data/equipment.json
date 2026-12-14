@@ -1,0 +1,98 @@
+[
+  {
+    "id": "aerondight",
+    "name": {"pl":"Aerondight", "en":"Aerondight", "pt":"Aerondight"},
+    "category": {"pl":"Relikt", "en":"Relic", "pt":"Relíquia"},
+    "type": {"pl":"Miecz srebrny", "en":"Silver sword", "pt":"Espada de prata"},
+    "damage": {"pl":"Świetlisty srebrny miecz, który rośnie w sile wraz z mistrzostwem.", "en":"A luminous silver sword that grows stronger with each perfect strike.", "pt":"Uma espada de prata luminosa que se torna mais forte a cada golpe perfeito."},
+    "effects": {"pl":"Stopniowe zwiększanie obrażeń", "en":"Progressively increases damage", "pt":"Aumenta o dano progressivamente"},
+    "weight": 2.5,
+    "price": 1800,
+    "kind": "weapon",
+    "image": "assets/images/equipment/aerondight.png"
+  },
+  {
+    "id": "mastercrafted-silver",
+    "name": {"pl":"Mistrzowski miecz srebrny", "en":"Mastercrafted Silver Sword", "pt":"Espada de prata magistral"},
+    "category": {"pl":"Rzemieślniczy", "en":"Crafted", "pt":"Artesanal"},
+    "type": {"pl":"Miecz srebrny", "en":"Silver sword", "pt":"Espada de prata"},
+    "damage": {"pl":"Silny uderzenie przeciw istotom magicznym i nieumarłym.", "en":"Strong striking power against magical and undead creatures.", "pt":"Golpes poderosos contra criaturas mágicas e mortos-vivos."},
+    "effects": {"pl":"Podwyższony poziom obrażeń srebra", "en":"Increased silver damage", "pt":"Dano de prata aumentado"},
+    "weight": 1.9,
+    "price": 1250,
+    "kind": "weapon",
+    "image": "assets/images/equipment/mastercrafted_silver_sword.png"
+  },
+  {
+    "id": "feline-steel",
+    "name": {"pl":"Stalowy miecz Kota", "en":"Feline Steel Sword", "pt":"Espada de aço do Gato"},
+    "category": {"pl":"Zestaw wiedźmiński", "en":"Witcher set", "pt":"Conjunto de bruxo"},
+    "type": {"pl":"Miecz stalowy", "en":"Steel sword", "pt":"Espada de aço"},
+    "damage": {"pl":"Lekki miecz o wysokiej szybkości i intensywnej sile krytycznej.", "en":"A light sword with high attack speed and strong critical chance.", "pt":"Uma espada leve com grande velocidade de ataque e elevada probabilidade de golpe crítico."},
+    "effects": {"pl":"Premia do szybkości i trafień krytycznych", "en":"Bonus to attack speed and critical chance", "pt":"Bónus à velocidade de ataque e aos golpes críticos"},
+    "weight": 2.1,
+    "price": 980,
+    "kind": "weapon",
+    "image": "assets/images/equipment/grandmaster_feline_steel_sword.png"
+  },
+  {
+    "id": "geralt-crossbow",
+    "name": {"pl":"Cięciwa Geralta", "en":"Geralt's Crossbow", "pt":"Besta de Geralt"},
+    "category": {"pl":"Zwykły", "en":"Common", "pt":"Comum"},
+    "type": {"pl":"Kusza", "en":"Crossbow", "pt":"Besta"},
+    "damage": {"pl":"Pozwala atakować stworzenia z dystansu i strącać latające potwory.", "en":"Allows ranged attacks and knocking down flying monsters.", "pt":"Permite atacar à distância e derrubar monstros voadores."},
+    "effects": {"pl":"Obrażenia dystansowe", "en":"Ranged damage", "pt":"Dano à distância"},
+    "weight": 1.3,
+    "price": 160,
+    "kind": "weapon",
+    "image": "assets/images/equipment/crossbow_geralt.png"
+  },
+  {
+    "id": "temerian-armor",
+    "name": {"pl":"Temerski pancerz", "en":"Temerian Armor", "pt":"Armadura temeriana"},
+    "category": {"pl":"Średni", "en":"Medium", "pt":"Média"},
+    "type": {"pl":"Zbroja", "en":"Armor", "pt":"Armadura"},
+    "damage": {"pl":"Wyważona zbroja szyta na potrzeby wojowników z Temerii.", "en":"A balanced armor tailored for Temerian soldiers.", "pt":"Uma armadura equilibrada, concebida para os soldados de Teméria."},
+    "effects": {"pl":"Wysoka odporność na obrażenia cięte", "en":"High resistance to slashing damage", "pt":"Elevada resistência a dano cortante"},
+    "weight": 14,
+    "price": 620,
+    "kind": "armor",
+    "image": "assets/images/equipment/Temerian armor.png"
+  },
+  {
+    "id": "griffin-armor",
+    "name": {"pl":"Zbroja Gryfa", "en":"Griffin Armor", "pt":"Armadura do Grifo"},
+    "category": {"pl":"Zestaw wiedźmiński", "en":"Witcher set", "pt":"Conjunto de bruxo"},
+    "type": {"pl":"Zbroja", "en":"Armor", "pt":"Armadura"},
+    "damage": {"pl":"Zbroja wspierająca siłę znaków i odporność.", "en":"Armor that supports sign intensity and resilience.", "pt":"Armadura que reforça a intensidade dos sinais e a resistência."},
+    "effects": {"pl":"Premia do znaków i wytrzymałości", "en":"Bonus to sign intensity and stamina", "pt":"Bónus à intensidade dos sinais e à resistência"},
+    "weight": 12,
+    "price": 1500,
+    "kind": "armor",
+    "image": "assets/images/equipment/Legendary Griffin armor.png"
+  },
+  {
+    "id": "feline-armor",
+    "name": {"pl":"Zbroja Kota", "en":"Feline Armor", "pt":"Armadura do Gato"},
+    "category": {"pl":"Zestaw wiedźmiński", "en":"Witcher set", "pt":"Conjunto de bruxo"},
+    "type": {"pl":"Zbroja", "en":"Armor", "pt":"Armadura"},
+    "damage": {"pl":"Lekka zbroja zapewniająca umiarkowaną ochronę.", "en":"Light armor offering moderate protection.", "pt":"Armadura ligeira que oferece proteção moderada."},
+    "effects": {"pl":"Zwiększa siłę ataku i szansę na trafienie krytyczne.", "en":"Increases attack power and critical hit chance.", "pt":"Aumenta o poder de ataque e a probabilidade de golpes críticos."},
+    "weight": 9,
+    "price": 1100,
+    "kind": "armor",
+    "image": "assets/images/equipment/Enhanced Feline armor.png"
+  },
+  {
+    "id": "ursine-armor",
+    "name": {"pl":"Zbroja Niedźwiedzia", "en":"Ursine Armor", "pt":"Armadura do Urso"},
+    "category": {"pl":"Zestaw wiedźmiński", "en":"Witcher set", "pt":"Conjunto de bruxo"},
+    "type": {"pl":"Ciężka zbroja", "en":"Heavy armor", "pt":"Armadura pesada"},
+    "damage": {"pl":"Ciężka zbroja zapewniająca bardzo wysoką ochronę.", "en":"Heavy armor offering very high protection.", "pt":"Armadura pesada que oferece um nível de proteção muito elevado."},
+    "effects": {"pl":"Wzmacnia obronę i przyrost adrenaliny.", "en":"Improves defense and adrenaline gain.", "pt":"Reforça a defesa e o ganho de adrenalina."},
+    "weight": 18,
+    "price": 1750,
+    "kind": "armor",
+    "image": "assets/images/equipment/Enhanced legendary Ursine armor.png"
+  }
+]

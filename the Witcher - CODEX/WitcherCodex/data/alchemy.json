@@ -1,0 +1,34 @@
+[
+  {
+    "id": "swallow",
+    "name": {"pl":"Jaskółka", "en":"Swallow", "pt":"Andorinha"},
+    "category": {"pl":"Eliksir", "en":"Potion", "pt":"Poção"},
+    "effect": {"pl":"Wspomaga regenerację organizmu i przyspiesza leczenie ran.", "en":"Supports the body's regeneration and accelerates wound healing.", "pt":"Ajuda na regeneração do organismo e acelera a recuperação de ferimentos."},
+    "ingredients": {"pl":["Przyducha","Głębia"], "en":["Celandine","Drowner brain"], "pt":["Celidónia","Cérebro de afogador"]},
+    "image": ""
+  },
+  {
+    "id": "thunderbolt",
+    "name": {"pl":"Grom", "en":"Thunderbolt", "pt":"Trovão"},
+    "category": {"pl":"Eliksir", "en":"Potion", "pt":"Poção"},
+    "effect": {"pl":"Zwiększa siłę ataku Wiedźmina na krótki czas.", "en":"Temporarily increases the Witcher's attack power.", "pt":"Aumenta temporariamente o poder de ataque do Bruxo."},
+    "ingredients": {"pl":["Kurzy ślepiec","Szalej"], "en":["Cockatrice spike","Hellebore petals"], "pt":["Esporão de cocatriz","Pétalas de heléboro"]},
+    "image": ""
+  },
+  {
+    "id": "full-moon",
+    "name": {"pl":"Pełnia", "en":"Full Moon", "pt":"Lua Cheia"},
+    "category": {"pl":"Eliksir", "en":"Potion", "pt":"Poção"},
+    "effect": {"pl":"Zwiększa maksymalną pulę życia Wiedźmina.", "en":"Increases the Witcher's maximum vitality.", "pt":"Aumenta a vitalidade máxima do Bruxo."},
+    "ingredients": {"pl":["Nasiona balisy","Podgęstek"], "en":["Balisse seeds","Ribleaf"], "pt":["Sementes de balisse","Folha de costela"]},
+    "image": ""
+  },
+  {
+    "id": "necrophage-oil",
+    "name": {"pl":"Olejek przeciw trupojadom", "en":"Necrophage Oil", "pt":"Óleo para necrófagos"},
+    "category": {"pl":"Olejek", "en":"Oil", "pt":"Óleo"},
+    "effect": {"pl":"Zwiększa obrażenia srebrnego miecza przeciw trupojadom.", "en":"Increases silver sword damage against necrophages.", "pt":"Aumenta o dano da espada de prata contra necrófagos."},
+    "ingredients": {"pl":["Zęby ghula","Ciernie"], "en":["Ghoul's tooth","Dog tallow"], "pt":["Dente de carniçal","Sebo de cão"]},
+    "image": ""
+  }
+]
